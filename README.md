@@ -35,7 +35,7 @@ L'analyse est lancée manuellement et mise en cache. L'extension n'ajoute aucun 
 ### Compatibilité
 
 - WordPress `6.0+`
-- Testé jusqu'à WordPress `7.1.3`
+- Testé jusqu'à WordPress `7.2`
 - PHP `7.4+`
 - Éditeur de blocs Gutenberg moderne
 
@@ -148,7 +148,7 @@ Analysis is triggered manually and cached. The plugin does not add processing to
 ### Compatibility
 
 - WordPress `6.0+`
-- Tested up to WordPress `7.0`
+- Tested up to WordPress `7.2`
 - PHP `7.4+`
 - Modern Gutenberg block editor
 
